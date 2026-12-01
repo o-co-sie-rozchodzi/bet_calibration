@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/bettingeff/__init__.py
+src/bettingeff/data.py
+src/bettingeff.egg-info/PKG-INFO
+src/bettingeff.egg-info/SOURCES.txt
+src/bettingeff.egg-info/dependency_links.txt
+src/bettingeff.egg-info/top_level.txt
+tests/test_data.py
